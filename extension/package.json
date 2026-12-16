@@ -24,8 +24,8 @@
     "@types/selenium-webdriver": "4.35.7",
     "esbuild": "^0.28.2",
     "json-schema-to-typescript": "^15.0.4",
-    "playwright-core": "1.65.0",
-    "selenium-webdriver": "4.52.0",
+    "playwright-core": "1.66.0",
+    "selenium-webdriver": "4.55.0",
     "typescript": "^5.6.0",
     "web-ext": "10.8.0"
   }
