@@ -159,7 +159,7 @@ version = "0.13.1"
 dependencies = [
  "argon2",
  "axum",
- "base64 0.22.1",
+ "base64 0.23.1",
  "bookmoor-core",
  "ciborium",
  "getrandom 0.4.4",
