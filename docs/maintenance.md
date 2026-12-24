@@ -16,8 +16,10 @@ Configuration: [`renovate.json`](../renovate.json).
 - Renovate merges a PR itself once every check on it is green.
 - **Merged on their own:** patch and minor updates, pins and digests, lock
   file maintenance, and security fixes of packages that are not listed below.
+- **Merged by the daily Claude task after review:** major updates (label
+  `major`), once an independent review found nothing and every required
+  check is green.
 - **Never merged on their own** (label `needs-review`):
-  - every major update (label `major`);
   - minor updates of `0.x` packages;
   - language runtimes, toolchains and base images (`node`, `rust`, `debian`),
     and everything in the `Dockerfile`, the compose files and `mise.toml`;
@@ -49,8 +51,9 @@ work, and an independent review precedes every merge.
    ends at once.
 2. Repairs red checks on those PRs (stronger model).
 3. Merges non-major updates after an independent review and green CI.
-4. Prepares major updates, but does not merge them, and lists them in its
-   report.
+4. Prepares major updates like any other update and merges them after the
+   same independent review and green CI. Runtimes, toolchains and base images
+   (see above) stay with the owner and are listed in the report.
 5. Decides on a security release, see below.
 
 It touches no other PRs, never force-pushes and changes no settings. CI can
