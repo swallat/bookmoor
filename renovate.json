@@ -107,7 +107,7 @@
       "addLabels": ["needs-review"]
     },
     {
-      "description": "Major updates are only prepared, never merged on their own.",
+      "description": "Major updates are not merged by Renovate; the daily Claude task merges them after an independent review.",
       "matchUpdateTypes": ["major"],
       "automerge": false,
       "addLabels": ["needs-review", "major"]
