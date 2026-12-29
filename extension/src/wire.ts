@@ -17,6 +17,9 @@ export type Op1 =
       type: "add";
       url?: string | null;
     }
+  /**
+   * Partial update: only the fields that are present change.
+   */
   | {
       id: string;
       title?: string | null;
