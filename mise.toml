@@ -7,7 +7,7 @@
 # The tasks mirror the commands in .github/workflows/ci.yml; keep them in step.
 
 [tools]
-node = "22"
+node = "26"
 # stable matches CI; the minimum supported version is rust-version in Cargo.toml.
 rust = { version = "stable", components = "rustfmt,clippy" }
 
